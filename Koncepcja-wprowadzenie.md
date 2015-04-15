@@ -1,2 +1,0 @@
-* Przegląd systemu
-* Dokumenty związane
